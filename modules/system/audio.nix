@@ -8,5 +8,6 @@
     pulse.enable = true;
     wireplumber.enable = true;
   };
+  services.speechd.enable = false;
   environment.systemPackages = [ pkgs.wireplumber ];
 }
