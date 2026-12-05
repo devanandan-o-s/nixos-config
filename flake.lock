@@ -45,11 +45,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796349746,
-        "narHash": "sha256-8qRaWb6zlTNtE8VqUDfF4P7pDaUX28mzwXPzgXFaDt4=",
+        "lastModified": 1796463830,
+        "narHash": "sha256-Ti9xY4XV4QwJ3Jy+LAJe+KECCU0vj+OcA7S7o2EYkDc=",
         "owner": "noctalia-dev",
         "repo": "luciole",
-        "rev": "0c276c85a07aad54c3bae41800bb303b201f97b0",
+        "rev": "5faaa0f4b79634784708ebe42493fc8dab3a4cc8",
         "type": "github"
       },
       "original": {
@@ -65,11 +65,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1796348663,
-        "narHash": "sha256-oHdvgnmQN78rZY+8/o1yNY+IoFo5MUzwdRRTpb2ekPs=",
+        "lastModified": 1796455292,
+        "narHash": "sha256-YQDZVGS8S2LF7t9sL+Ni9tJaFW2CsBI8MOIMVENHIuc=",
         "owner": "mangowm",
         "repo": "mango",
-        "rev": "cf290433cc8eb482cd5323c69a0de71476712393",
+        "rev": "f5ae17b954151c11c82a9d8bb816e1fdea66ae2e",
         "type": "github"
       },
       "original": {
@@ -140,18 +140,15 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796214477,
-        "narHash": "sha256-3bA0YD6HvigPzB3zsjIM2Q7KxflxFDV/+CqQG3n7F08=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "02c2b5b48355961ddce5bb2b7d5dd1a56449ed65",
-        "type": "github"
+        "lastModified": 1796090349,
+        "narHash": "sha256-Nk+eBvdls+yiU9jMbA5oNgWcqnMhd3heBx+e1hha4UI=",
+        "rev": "478c8314389ef60a6286b825d8ab363ab62f73bd",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133810.478c8314389e/nixexprs.tar.zst"
       },
       "original": {
-        "owner": "NixOS",
-        "ref": "nixos-26.05",
-        "repo": "nixpkgs",
-        "type": "github"
+        "id": "nixpkgs",
+        "type": "indirect"
       }
     },
     "nixpkgs_4": {
@@ -172,11 +169,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1796348078,
-        "narHash": "sha256-ALs9IZaPgUSIIUADFcVicxCC1TZwCaqDGbnaW1IbmmU=",
+        "lastModified": 1796393461,
+        "narHash": "sha256-6HOX1VaaED+4PUlTkJTtDDi7NO59TFObTVfbjsy11fc=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "2ddbb8b640534d74821305731b39848ed922d26f",
+        "rev": "16e4fbe501dfc93813905a981a6b9e8724870577",
         "type": "github"
       },
       "original": {

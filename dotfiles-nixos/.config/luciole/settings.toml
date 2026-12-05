@@ -9,4 +9,4 @@ preview_width = 265
 show_hidden = false
 show_preview = true
 sidebar_width = 160
-view_mode = "miller"
+view_mode = "grid"

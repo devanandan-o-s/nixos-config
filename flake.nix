@@ -10,7 +10,7 @@
 
   inputs = {
     # Main system
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+   # nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
 
     # Separate unstable package set
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
