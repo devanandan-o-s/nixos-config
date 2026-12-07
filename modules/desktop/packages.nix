@@ -18,6 +18,7 @@
     wl-clipboard grim slurp brightnessctl playerctl pamixer
     nwg-look qt6Packages.qt6ct
     gh ghgrab tree-sitter aria2
+    gcc gnumake meson mesa binutils ninja libmpc
 
     # ---- extra CLI tools ----
     file which psmisc

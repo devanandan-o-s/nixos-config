@@ -7,6 +7,6 @@ expandable_folders = true
 miller_column_width = 180
 preview_width = 265
 show_hidden = false
-show_preview = true
+show_preview = false
 sidebar_width = 160
 view_mode = "grid"

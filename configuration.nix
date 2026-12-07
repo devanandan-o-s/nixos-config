@@ -1,4 +1,5 @@
 { ... }:
+
 {
   imports = [
     # ---- system ----
@@ -19,6 +20,7 @@
     ./modules/desktop/sddm.nix
     ./modules/desktop/portals.nix
     ./modules/desktop/luciole.nix
+     ./modules/desktop/umbriel.nix
     ./modules/desktop/zsh.nix
     ./modules/desktop/packages.nix
   ];

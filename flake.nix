@@ -9,20 +9,18 @@
   };
 
   inputs = {
-    # Main system
-   # nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
 
-    # Separate unstable package set
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    # MangoWM (omit follows if upstream provides a binary cache)
     mangowm = {
       url = "github:mangowm/mango";
     };
 
     luciole.url = "github:noctalia-dev/luciole";
 
-    # Noctalia (pinned to the cachix branch with no nixpkgs.follows)
+    umbriel.url = "github:noctalia-dev/umbriel";
+
     noctalia = {
       url = "github:noctalia-dev/noctalia/cachix";
     };

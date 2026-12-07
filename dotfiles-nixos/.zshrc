@@ -37,7 +37,7 @@ eval "$(zoxide init --cmd cd zsh)"
 alias upd="nh os switch -u"
 alias build="nh os switch"
 
-alias ls='eza --icons'
+alias ls='eza --icons auto'
 alias ll='eza -lah --icons --git'
 alias lt='eza --tree --level=2 --icons'
 alias lta='eza --tree -lah --level=2 --icons'
