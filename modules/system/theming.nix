@@ -1,6 +1,6 @@
 { pkgs, ... }:
 {
-  qt.enable = true; # makes Qt plugins (qt6ct) visible from system packages
+  qt.enable = true;
 
   environment.sessionVariables = {
     QT_QPA_PLATFORMTHEME = "qt6ct";
@@ -11,6 +11,7 @@
     libsForQt5.qt5ct
     bibata-cursors
     hicolor-icon-theme
+    nwg-look qt6Packages.qt6ct 
     xsettingsd
   ];
 }

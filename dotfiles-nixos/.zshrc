@@ -1,13 +1,15 @@
 
 # Enable Powerlevel10k instant prompt.
 # Keep this near the top of ~/.zshrc.
-if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
-  source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
-fi
+#if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
+#  source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
+#fi
 
 # Oh My Zsh
 
 export ZSH="/etc/oh-my-zsh"
+DISABLE_AUTO_UPDATE="true"
+ZSH_COMPDUMP="${XDG_CACHE_HOME:-$HOME/.cache}/.zcompdump-${HOST}-${ZSH_VERSION}"
 
 # Theme
 ZSH_THEME="powerlevel10k/powerlevel10k"
@@ -38,6 +40,4 @@ alias upd="nh os switch -u"
 alias build="nh os switch"
 
 alias ls='eza --icons auto'
-alias ll='eza -lah --icons --git'
-alias lt='eza --tree --level=2 --icons'
-alias lta='eza --tree -lah --level=2 --icons'
+alias n='/run/current-system/sw/bin/nvim'

@@ -1,24 +1,20 @@
-{ pkgs, ... }:
+{ pkgs,pkgs-unstable, ... }:
 {
   environment.systemPackages = with pkgs; [
     # ---- apps ----
     brave-origin
     kitty
-    neovim
+    neovim 
     localsend
     telegram-desktop
-    haruna
-    gthumb
     proton-vpn
-    gparted
+    pkgs-unstable.mango
 
     # ---- your utilities ----
-    btop yazi zoxide fastfetch git fzf ripgrep eza bat tree
-    curl wget unzip zip p7zip android-tools stow
+    btop yazi zoxide fastfetch fzf ripgrep eza bat tree fd 
+    curl wget unzip zip p7zip stow git android-tools gparted
     wl-clipboard grim slurp brightnessctl playerctl pamixer
-    nwg-look qt6Packages.qt6ct
-    gh ghgrab tree-sitter aria2
-    gcc gnumake meson mesa binutils ninja libmpc
+    gh ghgrab tree-sitter aria2  android-tools haruna gthumb
 
     # ---- extra CLI tools ----
     file which psmisc

@@ -8,5 +8,6 @@ miller_column_width = 180
 preview_width = 265
 show_hidden = false
 show_preview = false
+show_sidebar = true
 sidebar_width = 160
 view_mode = "grid"

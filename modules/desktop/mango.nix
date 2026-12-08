@@ -1,9 +1,9 @@
 { inputs, pkgs, ... }:
 
 {
-  imports = [
-    inputs.mangowm.nixosModules.mango
-  ];
+  #imports = [
+  #  inputs.mangowm.nixosModules.mango
+  #];
 
   programs.mango.enable = true;
   programs.xwayland.enable = true;
