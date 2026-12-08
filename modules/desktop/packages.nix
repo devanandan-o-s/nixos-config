@@ -1,4 +1,4 @@
-{ pkgs,pkgs-unstable, ... }:
+{ pkgs, ... }:
 {
   environment.systemPackages = with pkgs; [
     # ---- apps ----
@@ -8,7 +8,6 @@
     localsend
     telegram-desktop
     proton-vpn
-    pkgs-unstable.mango
 
     # ---- your utilities ----
     btop yazi zoxide fastfetch fzf ripgrep eza bat tree fd 

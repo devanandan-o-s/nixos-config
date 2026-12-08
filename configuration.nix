@@ -20,7 +20,7 @@
     ./modules/desktop/sddm.nix
     ./modules/desktop/portals.nix
     ./modules/desktop/luciole.nix
-    ./modules/desktop/zsh.nix
+    ./modules/desktop/fish.nix
     ./modules/desktop/packages.nix
   ];
 }

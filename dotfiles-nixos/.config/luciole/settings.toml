@@ -2,6 +2,7 @@ schema_version = 1
 
 [browser]
 background_opacity = 0.76
+chooser_view_mode = "grid"
 density = "comfortable"
 expandable_folders = true
 miller_column_width = 180

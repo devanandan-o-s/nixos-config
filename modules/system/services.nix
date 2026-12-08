@@ -1,5 +1,6 @@
 { pkgs, ... }:
 {
+  programs.fish.enable = true;
   security.polkit.enable = true;          # privilege prompts (Noctalia has its own agent)
   services.udisks2.enable = true;         # mount USB drives / Windows partitions
   services.gvfs.enable = true;            # Nautilus: trash, MTP phones, network shares

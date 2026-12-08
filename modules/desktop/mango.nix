@@ -1,4 +1,4 @@
-{ inputs, pkgs, ... }:
+{ inputs, pkgs,pkgs-unstable, ... }:
 
 {
   #imports = [
@@ -9,6 +9,8 @@
   programs.xwayland.enable = true;
 
   services.displayManager.defaultSession = "mango";
+  
+  environment.systemPackages = with pkgs-unstable; [ mango ];
 
   environment.systemPackages = with pkgs; [
     cliphist
