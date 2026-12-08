@@ -5,14 +5,6 @@
   programs.fish = {
     enable = true;
 
-    # Install Tide declaratively
-    plugins = [
-      {
-        name = "tide";
-        src = pkgs.fishPlugins.tide;
-      }
-    ];
-
     # Aliases
     shellAliases = {
       # General
@@ -42,7 +34,7 @@
       vim = "nvim";
 
       # NixOS
-      rebuild = "nh os switch";
+      build = "nh os switch";
       testbuild = "nh os test";
       upd = "nh os switch -u";
       clean = "sudo nix-collect-garbage -d";
@@ -156,51 +148,51 @@
       set -g tide_vi_mode_color_visual FF8700
     '';
 
-    # Custom Fish functions
-    functions = {
-      mkcd = ''
-        if test (count $argv) -eq 0
-            echo "Usage: mkcd <directory>"
-            return 1
-        end
+shellFunctions = {
+  mkcd = {
+    body = ''
+      if test (count $argv) -eq 0
+          echo "Usage: mkcd <directory>"
+          return 1
+      end
 
-        mkdir -p -- $argv[1]
-        and cd -- $argv[1]
-      '';
-
-      extract = ''
-        if test (count $argv) -eq 0
-            echo "Usage: extract <archive>"
-            return 1
-        end
-
-        switch $argv[1]
-          case '*.tar.gz' '*.tgz'
-            tar -xzf $argv[1]
-
-          case '*.tar.bz2'
-            tar -xjf $argv[1]
-
-          case '*.tar.xz'
-            tar -xJf $argv[1]
-
-          case '*.tar'
-            tar -xf $argv[1]
-
-          case '*.zip'
-            unzip $argv[1]
-
-          case '*.7z'
-            7z x $argv[1]
-
-          case '*'
-            echo "Unsupported archive format"
-            return 1
-        end
-      '';
-    };
+      mkdir -p -- $argv[1]
+      and cd -- $argv[1]
+    '';
   };
 
-  users.defaultUserShell = pkgs.fish;
-}
+  extract = {
+    body = ''
+      if test (count $argv) -eq 0
+          echo "Usage: extract <archive>"
+          return 1
+      end
 
+      switch $argv[1]
+        case '*.tar.gz' '*.tgz'
+          tar -xzf $argv[1]
+
+        case '*.tar.bz2'
+          tar -xjf $argv[1]
+
+        case '*.tar.xz'
+          tar -xJf $argv[1]
+
+        case '*.tar'
+          tar -xf $argv[1]
+
+        case '*.zip'
+          unzip $argv[1]
+
+        case '*.7z'
+          7z x $argv[1]
+
+        case '*'
+          echo "Unsupported archive format"
+          return 1
+      end
+        '';
+      };
+    };
+  };
+}

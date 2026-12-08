@@ -10,9 +10,8 @@
 
   services.displayManager.defaultSession = "mango";
   
-  environment.systemPackages = with pkgs-unstable; [ mango ];
-
   environment.systemPackages = with pkgs; [
+    pkgs-unstable.mango
     cliphist
     libnotify
     wlr-randr
