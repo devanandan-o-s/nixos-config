@@ -11,9 +11,9 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
-    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
+    #nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    #mangowm.url = "github:mangowm/mango";
+    mangowm.url = "github:mangowm/mango";
 
     luciole.url = "github:noctalia-dev/luciole";
 
@@ -22,26 +22,19 @@
     };
   };
 
-outputs = { self, nixpkgs, nixpkgs-unstable, ... }@inputs:
-    let
-      system = "x86_64-linux";
-      pkgs-unstable = import nixpkgs-unstable {
-        inherit system;
-        config.allowUnfree = true;
-      };
-    in {
-      nixosConfigurations.desktop = nixpkgs.lib.nixosSystem {
-        specialArgs = { inherit inputs pkgs-unstable; };
+outputs = { self, nixpkgs, ... }@inputs:
+  let
+    system = "x86_64-linux";
+  in {
+    nixosConfigurations.desktop = nixpkgs.lib.nixosSystem {
+      specialArgs = { inherit inputs; };
 
-        modules = [
-          {
-            nixpkgs.hostPlatform = system;
-          }
+      modules = [
+        {
+          nixpkgs.hostPlatform = system;
+        }
 
-          ./hosts/desktop
-        ];
-      };
+        ./hosts/desktop
+      ];
     };
- 
-}
-
+  };
