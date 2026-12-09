@@ -1,9 +1,9 @@
-{ inputs, pkgs,pkgs-unstable, ... }:
+{ inputs, pkgs, ... }:
 
 {
-  #imports = [
-  #  inputs.mangowm.nixosModules.mango
-  #];
+  imports = [
+    inputs.mangowm.nixosModules.mango
+  ];
 
   programs.mango.enable = true;
   programs.xwayland.enable = true;
@@ -11,7 +11,6 @@
   services.displayManager.defaultSession = "mango";
   
   environment.systemPackages = with pkgs; [
-    pkgs-unstable.mango
     cliphist
     libnotify
     wlr-randr
