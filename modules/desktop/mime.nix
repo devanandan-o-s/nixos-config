@@ -1,19 +1,15 @@
 
 { pkgs, ... }:
 
-{
-  environment.systemPackages = with pkgs; [
-    mpv
-  ];
-
-  # Emacs client desktop entry
-  xdg.desktopEntries.emacsclient = {
-    name = "Emacs";
+let
+  emacsDesktopItem = pkgs.makeDesktopItem {
+    name = "emacsclient";
+    desktopName = "Emacs";
     genericName = "Text Editor and Viewer";
     exec = "${pkgs.emacs-pgtk}/bin/emacsclient -c -n -a \"\" %F";
     terminal = false;
-    type = "Application";
-    mimeType = [
+    categories = [ "Utility" "TextEditor" ];
+    mimeTypes = [
       "text/plain"
       "application/pdf"
       "image/png"
@@ -24,10 +20,14 @@
       "image/tiff"
       "image/svg+xml"
     ];
-    categories = [ "Utility" "TextEditor" ];
   };
+in
+{
+  environment.systemPackages = [
+    pkgs.mpv
+    emacsDesktopItem
+  ];
 
-  # Default applications
   xdg.mime.defaultApplications = {
     # Browser
     "text/html" = "brave-origin.desktop";
