@@ -1,0 +1,14 @@
+schema_version = 1
+
+[browser]
+background_opacity = 0.76
+chooser_view_mode = "grid"
+density = "comfortable"
+expandable_folders = true
+miller_column_width = 180
+preview_width = 265
+show_hidden = false
+show_preview = true
+show_sidebar = true
+sidebar_width = 160
+view_mode = "grid"
