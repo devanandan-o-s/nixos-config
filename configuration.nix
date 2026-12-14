@@ -23,5 +23,6 @@
     ./modules/desktop/fish.nix
     ./modules/desktop/emacs.nix
     ./modules/desktop/packages.nix
+    ./modules/desktop/mime.nix
   ];
 }

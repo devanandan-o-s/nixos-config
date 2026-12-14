@@ -74,7 +74,57 @@
 ;; Org Mode
 ;; ==========================================
 
+
+;; Org directory
 (setq org-directory "~/org/")
+
+;; Files used by agenda
+(setq org-agenda-files
+      (directory-files-recursively org-directory "\\.org$"))
+
+;; Default notes file
+(setq org-default-notes-file
+      (expand-file-name "notes.org" org-directory))
+
+;; TODO states
+(setq org-todo-keywords
+      '((sequence
+         "TODO(t)"
+         "IN-PROGRESS(i)"
+         "WAITING(w)"
+         "|"
+         "DONE(d)"
+         "CANCELLED(c)")))
+
+;; Capture templates
+(setq org-capture-templates
+      '(("t" "Task" entry
+         (file+headline "~/org/agenda.org" "Inbox")
+         "* TODO %?\n  %U\n")
+
+        ("n" "Note" entry
+         (file+headline "~/org/notes.org" "Notes")
+         "* %?\n  %U\n")
+
+        ("j" "Journal" entry
+         (file+datetree "~/org/journal.org")
+         "* %U\n%?\n")))
+
+;; Start agenda on Monday
+(setq org-agenda-start-on-weekday 1)
+
+;; Save Org buffers automatically
+(setq org-clock-persist 'history)
+(org-clock-persistence-insinuate)
+
+
+;; Automatically open supported image files in image mode
+(auto-image-file-mode 1)
+
+;; Open PDF links inside Org using pdf-tools
+(after! org
+  (setf (cdr (assoc "\\.pdf\\'" org-file-apps)) 'emacs))
+
 
 ;; ==========================================
 ;; Identity (optional)
