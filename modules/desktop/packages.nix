@@ -14,7 +14,7 @@
     emacs-pgtk
 
     # ---- terminal & shell utilities ----
-    btop yazi stow
+    btop stow
     zoxide fzf fastfetch
     
 
@@ -37,11 +37,12 @@
     xdg-utils xdg-user-dirs # xdg-open; run `xdg-user-dirs-update` once
 
     # ---- storage & disk management ----
-    gparted ntfs3g
+    ntfs3g
 
     # ---- development & programming ----
-    shellcheck pandoc
+    shellcheck pandoc vips
     gcc gnumake cmake libtool
+
 
     wayland-utils drm_info wlopm
 

@@ -30,7 +30,7 @@
       gd = "git diff";
 
       # Editors
-      e = "emacsclient -t -a ''";
+      e = "emacsclient -c -n -a ''";
 
       # NixOS
       build = "nh os switch";

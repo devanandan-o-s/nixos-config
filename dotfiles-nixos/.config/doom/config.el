@@ -125,6 +125,44 @@
 (after! org
   (setf (cdr (assoc "\\.pdf\\'" org-file-apps)) 'emacs))
 
+(use-package! evil-multiedit
+  :after evil
+  :config
+  (evil-multiedit-default-keybinds))
+
+;; Image viewer
+(setq image-auto-resize t
+      image-auto-resize-on-window-resize 0.5)
+
+(defun my/image-fit-on-open ()
+  (when (derived-mode-p 'image-mode)
+    (image-transform-fit-both)))
+
+(add-hook 'image-mode-hook #'my/image-fit-on-open)
+
+;; ==========================================
+;; Cursor styles for Evil in terminal
+;; ==========================================
+
+(after! evil
+  (setq evil-normal-state-cursor '(box)
+        evil-insert-state-cursor '(bar)
+        evil-visual-state-cursor '(hollow)
+        evil-replace-state-cursor '(hbar)))
+
+(after! dirvish
+  (dirvish-override-dired-mode)
+
+  ;; File listing
+  (setq dirvish-attributes
+        '(nerd-icons file-size collapse subtree-state))
+
+  ;; Preview support
+  (setq dirvish-preview-dispatchers
+        '(image gif video audio epub pdf archive))
+
+  ;; Safe deletion
+  (setq delete-by-moving-to-trash t))
 
 ;; ==========================================
 ;; Identity (optional)

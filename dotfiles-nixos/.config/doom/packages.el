@@ -1,5 +1,5 @@
 ;;; $DOOMDIR/packages.el -*- lexical-binding: t; no-byte-compile: t -*-
-
+(package! evil-multiedit)
 ;; To install a package:
 ;;
 ;;   1. Declare them here in a `package!' statement,

@@ -12,10 +12,10 @@ let
     mimeTypes = [
       "text/plain"
       "application/pdf"
-      "image/png"
       "image/jpeg"
-      "image/gif"
+      "image/png"
       "image/webp"
+      "image/gif"
       "image/bmp"
       "image/tiff"
       "image/svg+xml"
@@ -36,13 +36,13 @@ in
     "x-scheme-handler/about" = "brave-origin.desktop";
     "x-scheme-handler/unknown" = "brave-origin.desktop";
 
-    # Video player
+    # Video
     "video/mp4" = "mpv.desktop";
     "video/x-matroska" = "mpv.desktop";
     "video/webm" = "mpv.desktop";
     "video/x-msvideo" = "mpv.desktop";
 
-    # Image viewer
+    # Images
     "image/jpeg" = "emacsclient.desktop";
     "image/png" = "emacsclient.desktop";
     "image/webp" = "emacsclient.desktop";
@@ -51,10 +51,10 @@ in
     "image/tiff" = "emacsclient.desktop";
     "image/svg+xml" = "emacsclient.desktop";
 
-    # PDF viewer
+    # PDF
     "application/pdf" = "emacsclient.desktop";
 
-    # Text editor
+    # Text
     "text/plain" = "emacsclient.desktop";
 
     # Telegram

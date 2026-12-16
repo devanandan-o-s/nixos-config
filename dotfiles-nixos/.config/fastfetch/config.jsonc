@@ -105,16 +105,6 @@
       "key": "├  Packages",
       "keyColor": "38;2;200;200;200"
     },
-    {
-      "type": "icons",
-      "key": "├  Icons",
-      "keyColor": "38;2;200;200;200"
-    },
-    {
-      "type": "font",
-      "key": "└  Font",
-      "keyColor": "38;2;200;200;200"
-    },
 
     {
       "type": "custom",
