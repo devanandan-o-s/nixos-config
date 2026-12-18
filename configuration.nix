@@ -13,6 +13,7 @@
     ./modules/system/users.nix
     ./modules/system/services.nix
     ./modules/system/theming.nix
+    ./modules/system/appimage.nix
 
     # ---- desktop ----
     ./modules/desktop/mango.nix

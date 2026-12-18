@@ -140,6 +140,12 @@
 
 (add-hook 'image-mode-hook #'my/image-fit-on-open)
 
+
+(after! dired-aux
+  (setq dired-guess-shell-alist-user
+        '(("\\.\\(mp4\\|mkv\\|avi\\|webm\\|mov\\|flv\\|wmv\\|m4v\\)$"
+           "mpv"))))
+
 ;; ==========================================
 ;; Cursor styles for Evil in terminal
 ;; ==========================================

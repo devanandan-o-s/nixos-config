@@ -4,7 +4,7 @@
     enable = true;
     wlr.enable = true;
     extraPortals = [
-    inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
+  #  inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
 	  pkgs.xdg-desktop-portal-gtk
 	  pkgs.xdg-desktop-portal-wlr
     ];

@@ -4,7 +4,7 @@
 {
   environment.systemPackages = with pkgs; [
 
-    # ---- gui applications ----
+    #---- gui applications ----
     brave-origin
     kitty
     telegram-desktop
@@ -12,8 +12,9 @@
     proton-vpn
     mpv
     emacs-pgtk
+    luciole
 
-    # ---- terminal & shell utilities ----
+    #--- shell utilities ----
     btop stow
     zoxide fzf fastfetch
     
@@ -40,11 +41,12 @@
     ntfs3g
 
     # ---- development & programming ----
-    shellcheck pandoc vips
+    shellcheck pandoc vips ffmpegthumbnailer
     gcc gnumake cmake libtool
 
 
-    wayland-utils drm_info wlopm
+    # --- wayaland and de essentials ----
+    wayland-utils drm_info wlopm noctalia
 
     # ---- Nix utilities ----
     nvd nix-output-monitor

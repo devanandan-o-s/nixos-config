@@ -1,6 +1,29 @@
 
 { pkgs, ... }:
 
+let
+  emacsDesktopItem = pkgs.makeDesktopItem {
+    name = "emacsclient";
+    desktopName = "Emacs";
+    genericName = "Text Editor and Viewer";
+    exec = "${pkgs.emacs-pgtk}/bin/emacsclient -c -n -a \"\" %F";
+    terminal = false;
+    categories = [ "Utility" "TextEditor" ];
+    mimeTypes = [
+      "text/plain"
+      "application/pdf"
+      "image/jpeg"
+      "image/png"
+      "image/webp"
+      "image/gif"
+      "image/bmp"
+      "image/tiff"
+      "image/svg+xml"
+    ];
+  };
+in
+{
+
   xdg.mime.defaultApplications = {
     # Browser
     "text/html" = "brave-origin.desktop";

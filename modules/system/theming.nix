@@ -9,7 +9,7 @@
 
   environment.systemPackages = with pkgs; [
     libsForQt5.qt5ct
-    bibata-cursors
+#    bibata-cursors
     hicolor-icon-theme
     nwg-look qt6Packages.qt6ct 
     xsettingsd
