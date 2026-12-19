@@ -30,7 +30,7 @@
       gd = "git diff";
 
       # Editors
-      e = "emacsclient -c -n -a ''";
+      v = "nvim";
 
       # NixOS
       build = "nh os switch";
@@ -53,8 +53,8 @@
       set -g fish_cursor_visual block
 
       # Environment
-      set -gx EDITOR emacsclient
-      set -gx VISUAL emacsclient
+      set -gx EDITOR nvim
+      set -gx VISUAL nvim
       set -gx PAGER less
       set -gx LESS -R
 

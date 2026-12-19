@@ -4,18 +4,21 @@ x-scheme-handler/http=brave-origin.desktop
 x-scheme-handler/https=brave-origin.desktop
 x-scheme-handler/about=brave-origin.desktop
 x-scheme-handler/unknown=brave-origin.desktop
-image/jpeg=org.gnome.gThumb.desktop
-image/png=org.gnome.gThumb.desktop
-image/webp=org.gnome.gThumb.desktop
+image/jpeg=gthumb.desktop
+image/png=gthumb.desktop
+image/webp=gthumb.desktop
 video/mp4=haruna.desktop
 video/x-matroska=haruna.desktop
 video/webm=haruna.desktop
 application/pdf=org.gnome.Evince.desktop
 text/plain=com.microsoft.VSCode.desktop
-image/gif=org.gnome.gThumb.desktop
+image/gif=gthumb.desktop
 video/x-msvideo=haruna.desktop
 x-scheme-handler/tg=org.telegram.desktop.desktop
 x-scheme-handler/tonsite=org.telegram.desktop.desktop
+image/bmp=gthumb.desktop
+image/tiff=gthumb.desktop
+image/svg+xml=gthumb.desktop
 
 [Added Associations]
 x-scheme-handler/tg=org.telegram.desktop.desktop;

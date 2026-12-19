@@ -1,28 +1,12 @@
 
 { pkgs, ... }:
 
-let
-  emacsDesktopItem = pkgs.makeDesktopItem {
-    name = "emacsclient";
-    desktopName = "Emacs";
-    genericName = "Text Editor and Viewer";
-    exec = "${pkgs.emacs-pgtk}/bin/emacsclient -c -n -a \"\" %F";
-    terminal = false;
-    categories = [ "Utility" "TextEditor" ];
-    mimeTypes = [
-      "text/plain"
-      "application/pdf"
-      "image/jpeg"
-      "image/png"
-      "image/webp"
-      "image/gif"
-      "image/bmp"
-      "image/tiff"
-      "image/svg+xml"
-    ];
-  };
-in
 {
+  environment.systemPackages = with pkgs; [
+    gthumb
+    evince
+    neovim
+  ];
 
   xdg.mime.defaultApplications = {
     # Browser
@@ -39,19 +23,19 @@ in
     "video/x-msvideo" = "mpv.desktop";
 
     # Images
-    "image/jpeg" = "emacsclient.desktop";
-    "image/png" = "emacsclient.desktop";
-    "image/webp" = "emacsclient.desktop";
-    "image/gif" = "emacsclient.desktop";
-    "image/bmp" = "emacsclient.desktop";
-    "image/tiff" = "emacsclient.desktop";
-    "image/svg+xml" = "emacsclient.desktop";
+    "image/jpeg" = "org.gnome.gthumb.desktop";
+    "image/png" = "org.gnome.gthumb.desktop";
+    "image/webp" = "org.gnome.gthumb.desktop";
+    "image/gif" = "org.gnome.gthumb.desktop";
+    "image/bmp" = "org.gnome.gthumb.desktop";
+    "image/tiff" = "org.gnome.gthumb.desktop";
+    "image/svg+xml" = "org.gnome.gthumb.desktop";
 
     # PDF
-    "application/pdf" = "emacsclient.desktop";
+    "application/pdf" = "org.gnome.Evince.desktop";
 
     # Text
-    "text/plain" = "emacsclient.desktop";
+    "text/plain" = "neovim.desktop";
 
     # Telegram
     "x-scheme-handler/tg" = "org.telegram.desktop.desktop";

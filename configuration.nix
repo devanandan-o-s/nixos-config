@@ -22,7 +22,6 @@
     ./modules/desktop/portals.nix
     ./modules/desktop/luciole.nix
     ./modules/desktop/fish.nix
-    ./modules/desktop/emacs.nix
     ./modules/desktop/packages.nix
     ./modules/desktop/mime.nix
   ];

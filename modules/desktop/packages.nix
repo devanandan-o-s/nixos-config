@@ -10,14 +10,16 @@
     telegram-desktop
     localsend
     proton-vpn
-    mpv
-    emacs-pgtk
-    luciole
+
+    #--- media viewer ----
+    mpv gthumb evince yazi
 
     #--- shell utilities ----
     btop stow
     zoxide fzf fastfetch
-    
+
+    # --- noctalia utils ---
+    noctalia luciole
 
     # ---- modern CLI replacements ----
     bat eza fd ripgrep tree
@@ -41,15 +43,16 @@
     ntfs3g
 
     # ---- development & programming ----
-    shellcheck pandoc vips ffmpegthumbnailer
-    gcc gnumake cmake libtool
+    neovim 
+    tree-sitter python3 luarocks lazygit
+    gcc gnumake cmake
 
 
     # --- wayaland and de essentials ----
-    wayland-utils drm_info wlopm noctalia
+    wayland-utils drm_info wlopm
 
     # ---- Nix utilities ----
-    nvd nix-output-monitor
+    nvd nix-output-monitor alejandra
 
     # ---- miscellaneous system utilities ----
     file which psmisc

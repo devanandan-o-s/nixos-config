@@ -3,10 +3,10 @@
 
 include "/home/daito/.gtkrc-2.0.mine"
 gtk-theme-name="Adwaita-AMOLED"
-gtk-icon-theme-name="WhiteSur-pink"
-gtk-font-name="JetBrainsMonoNL Nerd Font Propo Semi-Bold 12"
-gtk-cursor-theme-name="Bibata-Modern-Ice"
-gtk-cursor-theme-size=28
+gtk-icon-theme-name="WhiteSur-yellow"
+gtk-font-name="JetBrainsMonoNL Nerd Font Medium 12"
+gtk-cursor-theme-name="Adwaita"
+gtk-cursor-theme-size=24
 gtk-toolbar-style=GTK_TOOLBAR_ICONS
 gtk-toolbar-icon-size=GTK_ICON_SIZE_LARGE_TOOLBAR
 gtk-button-images=0
