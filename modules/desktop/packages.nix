@@ -14,15 +14,13 @@
     #--- media viewer ----
     mpv gthumb evince yazi
 
-    #--- shell utilities ----
-    btop stow
-    zoxide fzf fastfetch
-
-    # --- noctalia utils ---
+    # --- noctalia & utils ---
     noctalia luciole
 
-    # ---- modern CLI replacements ----
-    bat eza fd ripgrep tree
+    # ----  CLI utils----
+    bat eza fd ripgrep btop zoxide fzf
+    tree fastfetch
+    stow
 
     # ---- networking & downloads ----
     curl wget aria2 
@@ -43,7 +41,7 @@
     ntfs3g
 
     # ---- development & programming ----
-    neovim 
+    neovim
     tree-sitter python3 luarocks lazygit
     gcc gnumake cmake
 
