@@ -9,15 +9,12 @@
 #  };
 
   inputs = {
-    #nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
-
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     mangowm = {
      url = "github:mangowm/mango";
       inputs.nixpkgs.follows = "nixpkgs";
    };
-
     #luciole.url = "github:noctalia-dev/luciole";
 
     #noctalia = {
