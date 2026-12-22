@@ -1,4 +1,4 @@
-{ ... }:
+{ pkgs, ... }:
 {
   imports = [
     ../../configuration.nix
@@ -7,8 +7,13 @@
 
   networking.hostName = "desktop";
   system.stateVersion = "26.05";
-  hardware.graphics.enable = true;
-
+  hardware.graphics = {
+    enable = true;
+    extraPackages = with pkgs; [
+      intel-media-driver
+      vpl-gpu-rt
+    ];
+  };
   environment.sessionVariables = {
     LIBVA_DRIVER_NAME = "iHD";
   };

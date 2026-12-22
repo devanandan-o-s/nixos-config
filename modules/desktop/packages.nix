@@ -12,13 +12,13 @@
     proton-vpn
 
     #--- media viewer ----
-    mpv gthumb evince yazi
+    haruna gthumb evince yazi
 
-    # --- noctalia & utils ---
+    # --- noctalia  utils ---
     noctalia luciole
 
     # ----  CLI utils----
-    bat eza fd ripgrep btop zoxide fzf
+    bat eza fd ripgrep btop zoxide fzf jq
     tree fastfetch
     stow
 
@@ -30,7 +30,7 @@
 
     # ---- system monitoring & hardware ----
     ncdu pciutils usbutils lshw smartmontools
-    intel-gpu-tools intel-media-driver libva-utils
+    intel-gpu-tools libva-utils
     brightnessctl playerctl pamixer
 
     # ---- Wayland utilities ----
