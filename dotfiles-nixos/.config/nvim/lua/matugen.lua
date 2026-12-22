@@ -3,21 +3,21 @@
 function M.setup()
   require('base16-colorscheme').setup({
     base00 = '#000000',
-    base01 = '#03131b',
-    base02 = '#091d28',
-    base03 = '#616b71',
-    base04 = '#afb3b6',
-    base05 = '#f2f2f3',
-    base06 = '#f2f2f3',
-    base07 = '#f2f2f3',
+    base01 = '#191203',
+    base02 = '#261c07',
+    base03 = '#716c61',
+    base04 = '#b6b4af',
+    base05 = '#f3f2f2',
+    base06 = '#f3f2f2',
+    base07 = '#f3f2f2',
     base08 = '#fd4663',
-    base09 = '#cc8166',
-    base0A = '#a8aee9',
-    base0B = '#a2d1ef',
-    base0C = '#e9ac96',
-    base0D = '#92c9ec',
-    base0E = '#969de9',
-    base0F = '#bec3f4',
+    base09 = '#79f43e',
+    base0A = '#d4f43e',
+    base0B = '#f6c256',
+    base0C = '#abf886',
+    base0D = '#f9d386',
+    base0E = '#e4f886',
+    base0F = '#effbb7',
   })
 
   local hi = function(group, opts)
@@ -25,28 +25,28 @@ function M.setup()
   end
 
   -- telescope.nvim
-  hi('TelescopeNormal',         { fg = '#f2f2f3',          bg = '#000000' })
-  hi('TelescopeBorder',         { fg = '#616b71',             bg = '#000000' })
-  hi('TelescopePromptNormal',   { fg = '#f2f2f3',          bg = '#000000' })
-  hi('TelescopePromptBorder',   { fg = '#616b71',             bg = '#000000' })
-  hi('TelescopePromptPrefix',   { fg = '#a2d1ef',             bg = '#000000' })
-  hi('TelescopePromptCounter',  { fg = '#afb3b6',  bg = '#000000' })
-  hi('TelescopePromptTitle',    { fg = '#000000',             bg = '#a2d1ef' })
-  hi('TelescopePreviewTitle',   { fg = '#000000',             bg = '#a8aee9' })
-  hi('TelescopeResultsTitle',   { fg = '#000000',             bg = '#cc8166' })
-  hi('TelescopeSelection',      { fg = '#f2f2f3',          bg = '#091d28' })
-  hi('TelescopeSelectionCaret', { fg = '#a2d1ef',             bg = '#091d28' })
-  hi('TelescopeMatching',       { fg = '#a2d1ef',             bold = true })
+  hi('TelescopeNormal',         { fg = '#f3f2f2',          bg = '#000000' })
+  hi('TelescopeBorder',         { fg = '#716c61',             bg = '#000000' })
+  hi('TelescopePromptNormal',   { fg = '#f3f2f2',          bg = '#000000' })
+  hi('TelescopePromptBorder',   { fg = '#716c61',             bg = '#000000' })
+  hi('TelescopePromptPrefix',   { fg = '#f6c256',             bg = '#000000' })
+  hi('TelescopePromptCounter',  { fg = '#b6b4af',  bg = '#000000' })
+  hi('TelescopePromptTitle',    { fg = '#000000',             bg = '#f6c256' })
+  hi('TelescopePreviewTitle',   { fg = '#000000',             bg = '#d4f43e' })
+  hi('TelescopeResultsTitle',   { fg = '#000000',             bg = '#79f43e' })
+  hi('TelescopeSelection',      { fg = '#f3f2f2',          bg = '#261c07' })
+  hi('TelescopeSelectionCaret', { fg = '#f6c256',             bg = '#261c07' })
+  hi('TelescopeMatching',       { fg = '#f6c256',             bold = true })
 
   -- mini.pick
-  hi('MiniPickNormal',         { fg = '#f2f2f3',          bg = '#000000' })
-  hi('MiniPickBorder',         { fg = '#616b71',             bg = '#000000' })
-  hi('MiniPickPrompt',   { fg = '#f2f2f3',          bg = '#000000' })
-  hi('MiniPickPromptPrefix',   { fg = '#a2d1ef',             bg = '#000000' })
-  hi('MiniPickBorderText',    { fg = '#000000',             bg = '#a2d1ef' })
-  hi('MiniPickMatchCurrent',      { fg = '#f2f2f3',          bg = '#091d28' })
-  hi('MiniPickPromptCaret', { fg = '#a2d1ef',             bg = '#091d28' })
-  hi('MiniPickMatchRanges',       { fg = '#a2d1ef',             bold = true })
+  hi('MiniPickNormal',         { fg = '#f3f2f2',          bg = '#000000' })
+  hi('MiniPickBorder',         { fg = '#716c61',             bg = '#000000' })
+  hi('MiniPickPrompt',   { fg = '#f3f2f2',          bg = '#000000' })
+  hi('MiniPickPromptPrefix',   { fg = '#f6c256',             bg = '#000000' })
+  hi('MiniPickBorderText',    { fg = '#000000',             bg = '#f6c256' })
+  hi('MiniPickMatchCurrent',      { fg = '#f3f2f2',          bg = '#261c07' })
+  hi('MiniPickPromptCaret', { fg = '#f6c256',             bg = '#261c07' })
+  hi('MiniPickMatchRanges',       { fg = '#f6c256',             bold = true })
 end
 
 -- Register a signal handler for SIGUSR1 (matugen updates).
