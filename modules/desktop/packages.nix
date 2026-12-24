@@ -42,7 +42,7 @@
 
     # ---- development & programming ----
     neovim
-    tree-sitter python3 luarocks lazygit
+    tree-sitter python3 luarocks lazygit lua
     gcc gnumake cmake
 
 

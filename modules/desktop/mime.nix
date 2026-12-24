@@ -2,12 +2,6 @@
 { pkgs, ... }:
 
 {
-  environment.systemPackages = with pkgs; [
-    gthumb
-    evince
-    neovim
-  ];
-
   xdg.mime.defaultApplications = {
     # Browser
     "text/html" = "brave-origin.desktop";

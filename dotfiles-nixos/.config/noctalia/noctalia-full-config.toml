@@ -4,6 +4,7 @@ high_contrast = false
 ui_scale = 1.0
 
 [audio]
+application_volume_sinks = []
 colorize_icons = false
 enable_notification_sounds = true
 enable_overdrive = false
@@ -37,9 +38,9 @@ order = [ "default" ]
     capsule_group = []
     capsule_opacity = 1.0
     capsule_padding = 6.0
-    capsule_thickness = 0.75999999046325684
+    capsule_thickness = 0.7599999904632568
     center = [ "clock" ]
-    compositor_blur = true
+    compositor_blur = false
     concave_edge_corners = true
     contact_shadow = false
     enabled = true
@@ -154,7 +155,7 @@ active_opacity = 1.0
 active_scale = 1.0
 auto_hide = false
 auto_hide_reveal_delay_ms = 250
-background_opacity = 0.87999999523162842
+background_opacity = 0.8799999952316284
 border = "outline_variant"
 border_width = 0.0
 colorize_icons = false
@@ -165,8 +166,8 @@ enabled = false
 icon_saturation = 1.0
 icon_shadow = false
 icon_size = 48
-inactive_opacity = 0.85000002384185791
-inactive_scale = 0.85000002384185791
+inactive_opacity = 0.8500000238418579
+inactive_scale = 0.8500000238418579
 item_spacing = 6
 launcher_custom_image = ""
 launcher_custom_image_colorize = false
@@ -313,12 +314,12 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@WL-1", "loc
     [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
     box_height = 196.0
     box_width = 720.0
-    cx = 474.49993896484375
-    cy = 864.74713134765625
+    cx = 472.49993896484375
+    cy = 872.2018432617188
     enabled = true
     output = "WL-1"
-    placement_height = 1044.0
-    placement_width = 949.0
+    placement_height = 1053.0
+    placement_width = 945.0
     rotation = 0.0
     type = "login_box"
 
@@ -373,12 +374,12 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@WL-1", "loc
     [lockscreen_widgets.widget."lockscreen-login-box@winit"]
     box_height = 196.0
     box_width = 810.0
-    cx = 471.0
-    cy = 876.0
+    cx = 475.5
+    cy = 864.4083251953125
     enabled = true
     output = "winit"
-    placement_height = 1058.0
-    placement_width = 942.0
+    placement_height = 1044.0
+    placement_width = 951.0
     rotation = 0.0
     type = "login_box"
 
@@ -409,7 +410,7 @@ temperature_night = 4000
 [notification]
 background_opacity = 1.0
 border = true
-border_color = "on_surface_variant"
+border_color = "primary"
 border_width = 2.5
 collapse_on_dismiss = true
 colorize_icons = false
@@ -432,7 +433,7 @@ show_progress_bar = true
 width = 360
 
 [osd]
-background_opacity = 0.74000000953674316
+background_opacity = 0.7400000095367432
 border = true
 border_color = "outline_variant"
 border_width = 1.0
@@ -474,7 +475,7 @@ mango_config = "/home/daito/.config/mango/config.conf"
 
 [plugins]
 auto_update = "all"
-enabled = [ "ashur-d/wallpaper-widget" ]
+enabled = [ "ashur-d/wallpaper-widget", "noctalia/wallhaven" ]
 
     [[plugins.source]]
     enabled = true
@@ -489,6 +490,7 @@ enabled = [ "ashur-d/wallpaper-widget" ]
     name = "community"
 
 [shell]
+app_icon_source = "desktop"
 avatar_path = ""
 button_borders = true
 card_borders = true
@@ -569,8 +571,12 @@ umbriel_overview_type_to_launch_enabled = false
         [shell.launcher.panels]
         ignored = [ "polkit", "setup-wizard", "test", "launcher" ]
 
+        [shell.launcher.providers.calculator]
+        global = false
+        prefix = ""
+
         [shell.launcher.providers.emoji]
-        global = true
+        global = false
         prefix = ""
 
     [shell.mpris]
@@ -618,6 +624,7 @@ umbriel_overview_type_to_launch_enabled = false
     append_mode_suffix = true
     confirm_region = false
     copy_to_clipboard = true
+    delete_clears_clipboard = true
     directory = ""
     filename_pattern = ""
     format = "png"
@@ -626,7 +633,7 @@ umbriel_overview_type_to_launch_enabled = false
     pipe_to_command = false
     quality = 90
     region_border_width = 2.0
-    region_dim_opacity = 0.64999997615814209
+    region_dim_opacity = 0.6499999761581421
     region_modifier = "none"
     remember_last_region = true
     save_to_file = true
@@ -698,7 +705,7 @@ umbriel_overview_type_to_launch_enabled = false
         variant = "destructive"
 
     [shell.shadow]
-    alpha = 0.55000001192092896
+    alpha = 0.550000011920929
     direction = "down"
 
     [shell.window_switcher]
@@ -755,18 +762,18 @@ swap_pct_critical_threshold = 80.0
 [theme]
 builtin = "Noctalia"
 community_palette = "Oxocarbon"
-custom_palette = ""
+custom_palette = "noctalia-wallpaper-mc"
 mode = "dark"
 pure_black_dark = true
 shell_mode = "follow"
 source = "wallpaper"
 sync_color_scheme = true
 terminal_colors = "palette"
-wallpaper_scheme = "m3-fruit-salad"
+wallpaper_scheme = "vibrant"
 
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "kcolorscheme", "kitty", "luciole", "mango", "qt" ]
-    community_ids = [ "telegram", "neovim", "vscode", "zed", "fastfetch", "whitesur-icons", "fzf", "yazi" ]
+    community_ids = [ "telegram", "lazyvim", "vscode", "zed", "fastfetch", "whitesur-icons", "fzf", "yazi" ]
     enable_builtin_templates = true
     enable_community_templates = true
 
@@ -803,6 +810,10 @@ max_length = 260.0
 min_length = 80.0
 title_scroll = "none"
 type = "active_window"
+
+[widget.bluetooth]
+hide_when_adapter_off = true
+type = "bluetooth"
 
 [widget.cpu]
 stat = "cpu_usage"
