@@ -170,6 +170,26 @@
   ;; Safe deletion
   (setq delete-by-moving-to-trash t))
 
+;; config.el — floating rounded-ish prompt feel for M-x / commands
+(after! vertico
+  (require 'vertico-posframe)
+  (vertico-posframe-mode 1)
+  (setq vertico-posframe-parameters
+        '((left-fringe . 12)
+          (right-fringe . 12)
+          (internal-border-width . 2)
+          (undecorated . t)))
+  ;; Orange border + subtle dark tint matching the screenshot  (setq vertico-posframe-poshandler #'posframe-poshandler-frame-top-center)
+
+  (custom-set-faces!
+    '(vertico-posframe-border :background "#ff5a1f")
+    '(vertico-posframe :background "#140703" :foreground "#f5ede8")
+    '(minibuffer-prompt :foreground "#ff7a3d" :weight bold)))
+
+;; Make `>` feel like the Cmdline prompt in M-x
+(setq crm-prompt "› "
+      read-extended-command-predicate #'command-completion-default-include-p)
+
 ;; ==========================================
 ;; Identity (optional)
 ;; ==========================================

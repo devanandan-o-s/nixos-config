@@ -18,7 +18,7 @@
     # ---- desktop ----
     ./modules/desktop/mango.nix
     ./modules/desktop/noctalia.nix
-    ./modules/desktop/sddm.nix
+    ./modules/desktop/greeter.nix
     ./modules/desktop/portals.nix
     ./modules/desktop/luciole.nix
     ./modules/desktop/fish.nix

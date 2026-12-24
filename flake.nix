@@ -15,6 +15,7 @@
      url = "github:mangowm/mango";
       inputs.nixpkgs.follows = "nixpkgs";
    };
+
     #luciole.url = "github:noctalia-dev/luciole";
 
     #noctalia = {

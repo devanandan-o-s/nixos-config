@@ -19,8 +19,8 @@
 
     # ----  CLI utils----
     bat eza fd ripgrep btop zoxide fzf jq
-    tree fastfetch
-    stow
+    fastfetch cmatrix
+    stow tree
 
     # ---- networking & downloads ----
     curl wget aria2 
@@ -41,10 +41,9 @@
     ntfs3g
 
     # ---- development & programming ----
-    neovim
+    neovim vscode-fhs
     tree-sitter python3 luarocks lazygit lua
     gcc gnumake cmake
-
 
     # --- wayaland and de essentials ----
     wayland-utils drm_info wlopm

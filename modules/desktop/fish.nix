@@ -8,7 +8,7 @@
     # Aliases
     shellAliases = {
       # General
-      c = "clear";
+      #c = "clear";
       q = "exit";
       h = "history";
       grep = "grep --color=auto";
@@ -22,15 +22,16 @@
       ls = "eza --icons auto";
 
       # Git
-      gs = "git status";
-      ga = "git add";
+      gs = "git status --short";
+      ga = "git add .";
       gc = "git commit";
-      gp = "git push";
+      gp = "git push origin main";
       gl = "git log --oneline --graph --decorate";
       gd = "git diff";
 
       # Editors
       v = "nvim";
+      c = "code";
 
       # NixOS
       build = "nh os switch";
@@ -43,6 +44,9 @@
       # General
       set -g fish_greeting ""
 
+      function code
+        command code $argv 2>/dev/null
+      end
       # Uncomment to enable Vim-style bindings
       # fish_vi_key_bindings
 
@@ -53,8 +57,8 @@
       set -g fish_cursor_visual block
 
       # Environment
-      set -gx EDITOR nvim
-      set -gx VISUAL nvim
+      set -gx EDITOR code
+      set -gx VISUAL code
       set -gx PAGER less
       set -gx LESS -R
 
