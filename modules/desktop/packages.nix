@@ -1,4 +1,3 @@
-
 { pkgs, ... }:
 
 {
@@ -22,7 +21,7 @@
     stow tree
 
     # ---- networking & downloads ----
-    curl wget aria2 
+    curl wget aria2
     unzip zip p7zip
     git gh ghgrab
     android-tools
@@ -40,7 +39,7 @@
     ntfs3g
 
     # ---- development & programming ----
-    neovim vscode-fhs 
+    neovim zed-editor
     tree-sitter python3 luarocks lazygit lua
     gcc gnumake cmake
 
@@ -55,4 +54,3 @@
 
   ];
 }
-

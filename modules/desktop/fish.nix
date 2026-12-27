@@ -33,6 +33,7 @@
       # Editors
       v = "nvim";
       c = "code";
+      z = "zeditor -n";
 
       # NixOS
       build = "nh os switch";

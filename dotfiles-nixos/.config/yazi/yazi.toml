@@ -32,9 +32,9 @@ ueberzug_offset = [ 0, 0, 0, 0 ]
 
 [opener]
 edit = [
-	{ run = "code %s", desc = "code",      for = "unix", block = true },
-	{ run = "code%s",          desc = "code",         for = "windows", orphan = true },
-	{ run = "code -w %s",       desc = "code (block)", for = "windows", block = true },
+	{ run = "zeditor %s", desc = "zeditor",      for = "unix", block = true },
+	{ run = "zeditor%s",          desc = "zeditor",         for = "windows", orphan = true },
+	{ run = "zeditor -w %s",       desc = "zeditor (block)", for = "windows", block = true },
 ]
 play = [
 	{ run = "xdg-open %s1",    desc = "Play", for = "linux", orphan = true },
@@ -79,7 +79,7 @@ rules = [
 	{ mime = "image/*", use = [ "open", "reveal" ] },
 	# Media
 	{ mime = "{audio,video}/*", use = [ "play", "reveal" ] },
-	# Code
+	# zeditor
 	{ mime = "application/{json,ndjson,javascript,wine-extension-ini}", use = [ "edit", "reveal" ] },
 	# Archive
 	{ mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", use = [ "extract", "reveal" ] },
@@ -117,9 +117,9 @@ spotters = [
 	{ mime = "multi/*", run = "multi" },
 	# Folder
 	{ mime = "folder/*", run = "folder" },
-	# Code
-	{ mime = "text/*", run = "code" },
-	{ mime = "application/{mbox,javascript,wine-extension-ini}", run = "code" },
+	# zeditor
+	{ mime = "text/*", run = "zeditor" },
+	{ mime = "application/{mbox,javascript,wine-extension-ini}", run = "zeditor" },
 	# Image
 	{ mime = "image/{avif,hei?,jxl}", run = "magick" },
 	{ mime = "image/svg+xml", run = "svg" },
@@ -153,9 +153,9 @@ preloaders = [
 ]
 previewers = [
 	{ mime = "folder/*", run = "folder" },
-	# Code
-	{ mime = "text/*", run = "code" },
-	{ mime = "application/{mbox,javascript,wine-extension-ini}", run = "code" },
+	# zeditor
+	{ mime = "text/*", run = "zeditor" },
+	{ mime = "application/{mbox,javascript,wine-extension-ini}", run = "zeditor" },
 	# JSON
 	{ mime = "application/{json,ndjson}", run = "json" },
 	# Image
