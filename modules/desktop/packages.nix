@@ -9,13 +9,12 @@
     kitty
     telegram-desktop
     localsend
-    proton-vpn
 
     #--- media viewer ----
     haruna gthumb evince yazi
 
     # --- noctalia  utils ---
-    noctalia luciole
+   noctalia luciole
 
     # ----  CLI utils----
     bat eza fd ripgrep btop zoxide fzf jq
@@ -41,7 +40,7 @@
     ntfs3g
 
     # ---- development & programming ----
-    neovim vscode-fhs
+    neovim vscode-fhs 
     tree-sitter python3 luarocks lazygit lua
     gcc gnumake cmake
 

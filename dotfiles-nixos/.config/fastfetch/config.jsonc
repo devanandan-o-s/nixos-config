@@ -11,15 +11,15 @@
       "right": 2
     },
     "color": {
-      "1": "#fb5174",
-      "2": "#fa7038"
+      "1": "#fc5078",
+      "2": "#fb6b37"
     }
   },
   "display": {
     "separator": " ",
     "color": {
-      "keys": "#fb5174",
-      "title": "#fa7038"
+      "keys": "#fc5078",
+      "title": "#fb6b37"
     },
     "percent": {
       "type": 5,
@@ -27,9 +27,9 @@
       "colorYellow": "bright_white",
       "colorRed": "white",
       "color": {
-        "green": "#fad138",
-        "yellow": "#fc829b",
-        "red": "#d20530"
+        "green": "#fbce37",
+        "yellow": "#fd829e",
+        "red": "#d30434"
       }
     }
   },

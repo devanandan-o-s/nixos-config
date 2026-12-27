@@ -7,15 +7,15 @@
 /* App-scoped CSS of enabled community GTK extensions; Noctalia maintains this file. */
 @import url("noctalia-extensions.css");
 
-@define-color accent_color #fb5174;
-@define-color accent_bg_color #fb5174;
+@define-color accent_color #fc5078;
+@define-color accent_bg_color #fc5078;
 @define-color accent_fg_color #25181b;
 
-@define-color destructive_bg_color #d20530;
-@define-color destructive_fg_color #f7e4e7;
+@define-color destructive_bg_color #d30434;
+@define-color destructive_fg_color #f8e5e8;
 
-@define-color error_bg_color #d20530;
-@define-color error_fg_color #f7e4e7;
+@define-color error_bg_color #d30434;
+@define-color error_fg_color #f8e5e8;
 
 @define-color window_bg_color #000000;
 @define-color window_fg_color #f3f2f2;
@@ -60,16 +60,16 @@
 @define-color theme_unfocused_selected_fg_color @accent_fg_color;
 
 :root {
-    --accent-color: #fb5174;
-    --accent-bg-color: #fb5174; 
+    --accent-color: #fc5078;
+    --accent-bg-color: #fc5078; 
     --accent-fg-color: #25181b;
 
-    --destructive-bg-color: #d20530;
-    --destructive-fg-color: #f7e4e7;
+    --destructive-bg-color: #d30434;
+    --destructive-fg-color: #f8e5e8;
 
-    --error-bg-color: #d20530;
-    --error-fg-color: #f7e4e7;
-    --error-color: #d20530;
+    --error-bg-color: #d30434;
+    --error-fg-color: #f8e5e8;
+    --error-color: #d30434;
 
     --window-bg-color: #000000;
     --window-fg-color: #f3f2f2;
@@ -98,13 +98,13 @@
     --sidebar-backdrop-color: @window_bg_color;
     --sidebar-border-color: @window_bg_color;
 
-    --warning-bg-color: #7d6303;
-    --warning-fg-color: #fef4cd;
-    --warning-color: #fad138;
+    --warning-bg-color: #7d6102;
+    --warning-fg-color: #fef3cd;
+    --warning-color: #fbce37;
 
-    --success-color: #fa7038;
-    --success-bg-color: #7d2603;
-    --success-fg-color: #fedbcd;
+    --success-color: #fb6b37;
+    --success-bg-color: #7d2302;
+    --success-fg-color: #fedacd;
     
     --shade-color: rgba(0, 0, 0, 0.36);
 }
