@@ -1,7 +1,12 @@
 { pkgs, ... }:
 
 {
-  environment.systemPackages = [ pkgs.starship ];
+  environment.systemPackages = with pkgs; [
+    starship
+    fzf
+    zoxide
+    eza
+  ];
 
   programs.fish = {
     enable = true;
@@ -86,8 +91,18 @@
       set -g fish_pager_color_completion normal
       set -g fish_pager_color_description brblack
 
-      # Starship prompt
       if status is-interactive
+        # fzf keybindings & completion
+        if command -q fzf
+          fzf --fish | source
+        end
+
+        # Smart cd replacement (keeps .., ..., .... working)
+        if command -q zoxide
+          zoxide init --cmd cd fish | source
+        end
+
+        # Starship prompt
         starship init fish | source
       end
     '';

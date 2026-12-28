@@ -10,7 +10,7 @@
     localsend
 
     #--- media viewer ----
-    haruna gthumb evince yazi sonora
+    haruna gthumb evince yazi 
 
     # --- noctalia  utils ---
    noctalia luciole
