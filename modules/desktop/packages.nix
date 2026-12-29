@@ -10,7 +10,7 @@
     localsend
 
     #--- media viewer ----
-    haruna gthumb evince yazi 
+    haruna evince yazi pinta 
 
     # --- noctalia  utils ---
    noctalia luciole
@@ -40,7 +40,7 @@
 
     # ---- development & programming ----
     neovim vscode-fhs
-    tree-sitter python3 luarocks lazygit lua
+    tree-sitter
     gcc gnumake cmake
 
     # --- wayaland and de essentials ----

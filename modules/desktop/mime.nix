@@ -1,4 +1,3 @@
-
 { pkgs, ... }:
 
 {
@@ -17,13 +16,13 @@
     "video/x-msvideo" = "mpv.desktop";
 
     # Images
-    "image/jpeg" = "org.gnome.gthumb.desktop";
-    "image/png" = "org.gnome.gthumb.desktop";
-    "image/webp" = "org.gnome.gthumb.desktop";
-    "image/gif" = "org.gnome.gthumb.desktop";
-    "image/bmp" = "org.gnome.gthumb.desktop";
-    "image/tiff" = "org.gnome.gthumb.desktop";
-    "image/svg+xml" = "org.gnome.gthumb.desktop";
+    "image/jpeg" = "com.github.PintaProject.Pinta.desktop";
+    "image/png" = "com.github.PintaProject.Pinta.desktop";
+    "image/webp" = "com.github.PintaProject.Pinta.desktop";
+    "image/gif" = "com.github.PintaProject.Pinta.desktop";
+    "image/bmp" = "com.github.PintaProject.Pinta.desktop";
+    "image/tiff" = "com.github.PintaProject.Pinta.desktop";
+    "image/svg+xml" = "com.github.PintaProject.Pinta.desktop";
 
     # PDF
     "application/pdf" = "org.gnome.Evince.desktop";
